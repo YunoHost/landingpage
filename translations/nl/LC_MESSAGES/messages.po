@@ -46,9 +46,6 @@ msgstr "Ga naar navigatie"
 msgid "Go to page settings"
 msgstr "Ga naar pagina instellingen"
 
-msgid "Go to search"
-msgstr "Ga naar zoeken"
-
 msgid "Page settings"
 msgstr "Pagina instellingen"
 

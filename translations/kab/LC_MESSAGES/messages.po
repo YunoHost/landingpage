@@ -42,9 +42,6 @@ msgstr "Ddu ar tunigin"
 msgid "Go to page settings"
 msgstr "Ddu ar usebter n iɣewwaren"
 
-msgid "Go to search"
-msgstr "Ddu ar unadi"
-
 msgid "Page settings"
 msgstr "Iɣewwaren n usebter"
 

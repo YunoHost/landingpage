@@ -45,9 +45,6 @@ msgstr "转到导航"
 msgid "Go to page settings"
 msgstr "转到页面设置"
 
-msgid "Go to search"
-msgstr "转到搜索"
-
 msgid "Page settings"
 msgstr "页面设置"
 

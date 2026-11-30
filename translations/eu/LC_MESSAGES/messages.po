@@ -46,9 +46,6 @@ msgstr "Joan nabigaziora"
 msgid "Go to page settings"
 msgstr "Joan orriaren ezarpenetara"
 
-msgid "Go to search"
-msgstr "Joan bilaketara"
-
 msgid "Page settings"
 msgstr "Orriaren ezarpenak"
 

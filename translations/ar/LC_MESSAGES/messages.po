@@ -46,9 +46,6 @@ msgstr "الانتقال إلى التصفح"
 msgid "Go to page settings"
 msgstr "النفاذ إلى إعدادات الصفحة"
 
-msgid "Go to search"
-msgstr "الانتقال إلى البحث"
-
 msgid "Page settings"
 msgstr "إعدادات الصفحة"
 

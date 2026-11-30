@@ -20,9 +20,6 @@ msgstr ""
 msgid "Go to page settings"
 msgstr ""
 
-msgid "Go to search"
-msgstr ""
-
 msgid "Page settings"
 msgstr ""
 
@@ -851,4 +848,3 @@ msgid ""
 "We are thankful for our sponsors providing us with infrastructure and "
 "grants!"
 msgstr ""
-

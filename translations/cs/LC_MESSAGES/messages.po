@@ -46,9 +46,6 @@ msgstr "Přejít na navigaci"
 msgid "Go to page settings"
 msgstr "Přejít na nastavení stránky"
 
-msgid "Go to search"
-msgstr "Přejít na vyhledávání"
-
 msgid "Page settings"
 msgstr "Nastavení stránky"
 

@@ -47,9 +47,6 @@ msgstr "Перейти до навігації"
 msgid "Go to page settings"
 msgstr "Перейти до сторінки налаштувань"
 
-msgid "Go to search"
-msgstr "Перейти до пошуку"
-
 msgid "Page settings"
 msgstr "Сторінка налаштувань"
 

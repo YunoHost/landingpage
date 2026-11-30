@@ -45,9 +45,6 @@ msgstr "Explora a web"
 msgid "Go to page settings"
 msgstr "Ir á páxina de axustes"
 
-msgid "Go to search"
-msgstr "Ir a Buscar"
-
 msgid "Page settings"
 msgstr "Páxina de axustes"
 

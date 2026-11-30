@@ -47,9 +47,6 @@ msgstr "Yönlendirmeye git"
 msgid "Go to page settings"
 msgstr "Sayfa ayarlarına git"
 
-msgid "Go to search"
-msgstr "Aramaya git"
-
 msgid "Page settings"
 msgstr "Sayfa ayarları"
 

@@ -40,9 +40,6 @@ msgstr ""
 msgid "Go to page settings"
 msgstr ""
 
-msgid "Go to search"
-msgstr ""
-
 msgid "Page settings"
 msgstr ""
 

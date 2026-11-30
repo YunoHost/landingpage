@@ -46,9 +46,6 @@ msgstr "Vai alla navigazione"
 msgid "Go to page settings"
 msgstr "Vai alle impostazioni della pagina"
 
-msgid "Go to search"
-msgstr "Vai alla ricerca"
-
 msgid "Page settings"
 msgstr "Impostazioni della pagina"
 

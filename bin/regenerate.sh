@@ -97,6 +97,8 @@ then
 
     mkdir -p "$LANDINGPAGE_DIST_DIR/assets/fonts/fontawesome"
     cp -Rf "assets/fonts/fontawesome"/{css,webfonts} "$LANDINGPAGE_DIST_DIR/assets/fonts/fontawesome"
+    # FA ships font-display:block which blocks text rendering; swap paints immediately with fallback
+    sed -i 's/font-display:block/font-display:swap/g' "$LANDINGPAGE_DIST_DIR/assets/fonts/fontawesome/css/"*.min.css
 
     mkdir -p "$LANDINGPAGE_DIST_DIR/assets/fonts/source-sans/WOFF2"
     cp -Rf "assets/fonts/source-sans/WOFF2/VF" "$LANDINGPAGE_DIST_DIR/assets/fonts/source-sans/WOFF2"
@@ -106,5 +108,6 @@ then
         --config "$LANDINGPAGE_DIR/tailwind.config.js" \
         --content "$LANDINGPAGE_DIST_DIR/*.en.html" \
         --input "$LANDINGPAGE_DIR/assets/css/input.css" \
+        --minify \
         --output "$LANDINGPAGE_DIST_DIR/assets/css/prod.min.css"
 fi

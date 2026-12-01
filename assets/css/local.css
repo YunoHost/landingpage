@@ -159,7 +159,8 @@ strong { font-weight: 600 !important; }
     from {opacity: 0}
     to {opacity: 1}
 }
-.slider-dot:hover, .slider-dot[aria-selected="true"] { background-color: #111 !important; }
+.slider-dot::after { content: ""; position: absolute; inset: 7px; border-radius: 9999px; background-color: #d1d5db; }
+.slider-dot:hover::after, .slider-dot[aria-selected="true"]::after { background-color: #111 !important; }
 
 footer li > a[href=""] {
     display: none;

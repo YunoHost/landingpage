@@ -26,11 +26,11 @@
 
         <div role="region" aria-label="{{ _('Carousel') }}" class="flex flex-col-reverse">
             <div class="flex flex-row space-x-2 justify-center py-5" role="tablist" aria-label="{{ _('Slide controls') }}">
-                <button id="tab-1" role="tab" class="slider-dot transition-colors duration-500 cursor-pointer inline-block rounded-full w-[10px] h-[10px] bg-gray-300" onclick="currentSlide(1)" aria-selected="true" aria-controls="slide-1" aria-label="{{ _('User portal: dark mode') }}" onkeydown="arrow(event)"></button>
-                <button id="tab-2" role="tab" class="slider-dot transition-colors duration-500 cursor-pointer inline-block rounded-full w-[10px] h-[10px] bg-gray-300" onclick="currentSlide(2)" aria-selected="false" aria-controls="slide-2" aria-label="{{ _('User portal: light mode with app description') }}" onkeydown="arrow(event)"></button>
-                <button id="tab-3" role="tab" class="slider-dot transition-colors duration-500 cursor-pointer inline-block rounded-full w-[10px] h-[10px] bg-gray-300" onclick="currentSlide(3)" aria-selected="false" aria-controls="slide-3" aria-label="{{ _('Administration panel: homepage') }}" onkeydown="arrow(event)"></button>
-                <button id="tab-4" role="tab" class="slider-dot transition-colors duration-500 cursor-pointer inline-block rounded-full w-[10px] h-[10px] bg-gray-300" onclick="currentSlide(4)" aria-selected="false" aria-controls="slide-4" aria-label="{{ _('Administration panel: app catalog') }}" onkeydown="arrow(event)"></button>
-                <button id="tab-5" role="tab" class="slider-dot transition-colors duration-500 cursor-pointer inline-block rounded-full w-[10px] h-[10px] bg-gray-300" onclick="currentSlide(5)" aria-selected="false" aria-controls="slide-5" aria-label="{{ _('Administration panel: app installation') }}" onkeydown="arrow(event)"></button>
+                <button id="tab-1" role="tab" class="slider-dot transition-colors duration-500 cursor-pointer inline-block relative rounded-full w-6 h-6" onclick="currentSlide(1)" aria-selected="true" aria-controls="slide-1" aria-label="{{ _('User portal: dark mode') }}" onkeydown="arrow(event)"></button>
+                <button id="tab-2" role="tab" class="slider-dot transition-colors duration-500 cursor-pointer inline-block relative rounded-full w-6 h-6" onclick="currentSlide(2)" aria-selected="false" aria-controls="slide-2" aria-label="{{ _('User portal: light mode with app description') }}" onkeydown="arrow(event)"></button>
+                <button id="tab-3" role="tab" class="slider-dot transition-colors duration-500 cursor-pointer inline-block relative rounded-full w-6 h-6" onclick="currentSlide(3)" aria-selected="false" aria-controls="slide-3" aria-label="{{ _('Administration panel: homepage') }}" onkeydown="arrow(event)"></button>
+                <button id="tab-4" role="tab" class="slider-dot transition-colors duration-500 cursor-pointer inline-block relative rounded-full w-6 h-6" onclick="currentSlide(4)" aria-selected="false" aria-controls="slide-4" aria-label="{{ _('Administration panel: app catalog') }}" onkeydown="arrow(event)"></button>
+                <button id="tab-5" role="tab" class="slider-dot transition-colors duration-500 cursor-pointer inline-block relative rounded-full w-6 h-6" onclick="currentSlide(5)" aria-selected="false" aria-controls="slide-5" aria-label="{{ _('Administration panel: app installation') }}" onkeydown="arrow(event)"></button>
             </div>
             <div class="relative w-full max-w-screen-lg mx-auto flex align-center justify-center">
                 <div id="slide-1" class="screenshot-slide hidden" role="tabpanel"
@@ -210,8 +210,8 @@
               <p>
                 {{ _("If you're not sure yet on, we invite you to [try the demo](https://doc.yunohost.org/try),  \nand take a look at [the pros and cons](https://doc.yunohost.org/selfhosting) of managing a server yourself.\n\nTake the time to think about what applications, what type of hardware and what domain name you want for your server.")
                 | markdown |replace('br />', 'br class="hidden md:inline">')
-                | replace("a href", "a class='bg-sky-200 text-sky-800 whitespace-nowrap smol-rotate' href",1)
-                | replace("a href", "a class='bg-amber-200 text-amber-800 whitespace-nowrap smol-rotate' href",1) }}
+                | replace("a href", "a class='bg-sky-200 text-sky-800 whitespace-nowrap smol-rotate underline' href",1)
+                | replace("a href", "a class='bg-amber-200 text-amber-800 whitespace-nowrap smol-rotate underline' href",1) }}
               </p>
           </div>
 
@@ -265,7 +265,7 @@
                 <article class="p-4 border-4 border-gray-300 dark:border-gray-700 rounded flex flex-col items-center justify-center hover:bg-gray-200 dark:hover:bg-gray-600">
                     <div>
                         <a href="{{ article['link'] }}"><h3 class="text-lg">{{ article["title"] }}</h3></a>
-                        <time class="opacity-50 text-sm" datetime="{{ article["date"] }}" class="italic">{{ article["date"][8:10] + "/" + article["date"][5:7] + "/" + article["date"][0:4] }}</time>
+                        <time class="text-sm italic text-gray-600 dark:text-gray-400" datetime="{{ article["date"] }}">{{ article["date"][8:10] + "/" + article["date"][5:7] + "/" + article["date"][0:4] }}</time>
                     </div>
                 </article>
                 {% endfor %}
@@ -316,8 +316,8 @@
           <h2>{{ _("They support us <3") }}</h2> {# ">  Boring comment to fix syntax highlighting #}
           <p class="mb-5">{{ _("We are thankful for our sponsors providing us with infrastructure and grants!") }}</p>
           <div class="mb-5 flex flex-wrap gap-5 justify-center !max-w-screen-md">
-                {% for supporter in ["nlnet", "ngi", "codelutin", "globenet", "gitoyen", "tetaneutral", "octopuce"] %}
-                <img src="assets/img/logo_{{ supporter }}.png" alt="{{ supporter }}" loading="lazy" class="h-16"/>
+                {% for supporter, w, h in [("nlnet", 640, 240), ("ngi", 267, 128), ("codelutin", 175, 108), ("globenet", 500, 169), ("gitoyen", 560, 183), ("tetaneutral", 373, 373), ("octopuce", 447, 129)] %}
+                <img src="assets/img/logo_{{ supporter }}.png" alt="{{ supporter }}" loading="lazy" width="{{ w }}" height="{{ h }}" class="h-16"/>
                 {% endfor %}
           </div>
       </section>
